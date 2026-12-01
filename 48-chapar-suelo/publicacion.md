@@ -3,8 +3,8 @@
 - Palabra clave principal: **chapar en escalada** · secundaria: **caída al suelo escalando de primero**
 - Archivo: `chapar-en-escalada-caidas-al-suelo.mp4` · Portada: el escalador estirado chapando y la cuerda floja en rojo, con «8 DE 11 CHAPANDO».
 - Variable R4: `cifra_antes_6s: true` («8 de 11»).
-- Tema de seguridad: lo lee Javi antes de publicar (la voz se generó sin su revisión, por decisión del usuario el 2026-11-30).
-- Textos al día con el guion nuevo (v4, «Te doy tres trucos…»). Plan 2026-12-01 (mejor hora de Metricool para martes, consultada el 11-30): **YouTube 16:00 · TikTok 18:00 · Instagram 21:00** (Europe/Madrid). Agenda de ese día vacía. Bloqueo: el mp4 v5 `77876e4983ed42d1` necesita las aprobaciones de usuario y Javi para subir a Publicaciones (candado).
+- Tema de seguridad: revisado por Javi de palabra (según el usuario, 2026-12-01).
+- Textos al día con el guion nuevo (v5). **Programado el 2026-12-01** (aprobado por el usuario en el chat; Javi, de palabra según el usuario): v5 `77876e4983ed42d1` en Publicaciones-betaclimb. Miércoles 2/12, Europe/Madrid: **YouTube 16:00** (Metricool 450181315) · **TikTok 18:00** (450181363) · **Instagram 21:00** (450181544). Etiqueta de IA activada en las tres. Medir el 2026-12-09 (7 días) y apuntar en `agentes/entrenamiento/resultados.jsonl` (`cifra_antes_6s: true`, hora de Instagram 21:00).
 
 ## Instagram
 ```
