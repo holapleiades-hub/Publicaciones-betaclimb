@@ -40,6 +40,7 @@ Más pequeño no siempre es mejor: 9 de cada 10 escaladores tenían dolor de pie
 Título (Metricool): Pies de gato: ¿tres tallas menos?
 
 ## YouTube
+Vídeo: `pies-de-gato-talla-tres-tallas-menos-youtube.mp4` (versión corta de 38 s, sin cierre ni logo, en bucle; prueba de retención en YouTube).
 Título:
 ```
 Pies de gato: cuánto deben apretar para no lesionarte
