@@ -16,6 +16,7 @@ Cada carpeta `NN-nombre/` tiene el `.mp4` y `publicacion.md` (título, descripci
 | `20-guerreros` | Guerreros de la roca: el libro sobre la cabeza en escalada |
 | `28-brazos-estirados` | Brazos estirados: cuelga del esqueleto (sin voz) |
 | `29-leer-la-via` | Lee la vía antes de subir (sin voz) |
+| `60-final-cuerda` | Nudo al final de la cuerda: con 60 m te bajan de 30 (voz real, aprobado) |
 
 Este es el único repositorio de publicaciones (el antiguo `betaclim_pub` se ha unificado aquí).
 
